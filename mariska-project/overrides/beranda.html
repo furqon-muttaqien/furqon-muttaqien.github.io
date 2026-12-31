@@ -41,6 +41,12 @@
   <ol class="b-langkah">{% for l in m.pasang.langkah %}<li><h3>{{ l.judul }}</h3><p>{{ l.isi }}</p>{% if l.perintah %}<div class="b-perintah"><code>{{ l.perintah }}</code><button type="button">Salin</button></div>{% endif %}</li>{% endfor %}</ol>
   <p><a href="{{ ('memasang' ~ ekor) | url }}">Baca langkah lengkapnya</a></p>
 </div></section>
+{% if m.pengguna and m.pengguna.situs %}
+<section class="b-muda"><div class="b-isi b-kolom b-pengguna">
+  <div><h2>{{ m.pengguna.judul }}</h2><p class="b-antar">{{ m.pengguna.penjelasan }}</p></div>
+  <ul class="b-kartu">{% for s in m.pengguna.situs %}<li class="muncul"><h3>{{ s.nama }}</h3><p>{{ s.isi }}</p><p><a href="{{ s.alamat }}">{{ s.alamat | replace('https://', '') }}</a></p></li>{% endfor %}</ul>
+</div></section>
+{% endif %}
 <section class="b-undang"><div class="b-isi b-sejajar">
   <div><h2>{{ m.undang.judul }}</h2><p class="b-antar">{{ m.undang.isi }}</p></div>
   <a class="b-tombol b-isi-teal" href="{{ ('undang-kami' ~ ekor) | url }}">{{ m.undang.tombol }}</a>
