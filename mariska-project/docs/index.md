@@ -1,7 +1,7 @@
 ---
 # Teks beranda. Ubah tulisan di sebelah kanan tanda titik dua, lalu simpan. Susunan dan desainnya ada di overrides/beranda.html.
 template: beranda.html
-title: Beranda
+title: CMS untuk Kelompok dan Pusat Riset
 hide:
   - navigation
   - toc
