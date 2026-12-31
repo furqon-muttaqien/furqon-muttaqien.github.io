@@ -7,7 +7,7 @@ hide:
 
 # Fitur Mariska
 
-Yang bisa dilakukan pengunjung, anggota, dan pengelola situs.
+Mariska adalah CMS khusus riset. Berikut yang bisa dilakukan pengunjung, anggota, dan pengelola situs.
 
 ## Katalog Karya yang terisi dari DOI
 
