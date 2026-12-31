@@ -18,7 +18,7 @@ Halaman ini mengatur tampilan dan tulisan umum di situs. Perubahannya berlaku un
 | Profil | Kata sambutan, visi, misi, sejarah singkat, dan fasilitas |
 | Bergabung | Teks halaman Bergabung |
 | Kontak dan Footer | Alamat, email, WhatsApp, media sosial, lokasi peta, warna dan isi footer, serta tautan terkait |
-| Anggota | Tampilan daftar di halaman Anggota: ukuran dan gaya kartu, atau tanpa kartu |
+| Anggota | Tampilan daftar di halaman Anggota: ukuran dan gaya kartu, atau tanpa kartu, serta urutannya |
 | Cetakan | Kop cetakan Monev |
 | Kunci dan Layanan | Key AI, Dataverse, API, dan verifikasi Google |
 | Data Contoh | Mengisi dan menghapus data contoh |
@@ -288,7 +288,8 @@ Footer adalah bagian paling bawah semua halaman. Pengaturannya ada di tab **Kont
 1. Buka tab **Anggota**.
 2. Pilih **Tiga, kartu besar**, **Empat, kartu kecil**, atau **Tanpa kartu**.
 3. Di **Gaya kartu dan panel**, pilih **Kotak bersudut bulat** atau **Bulat**.
-4. Klik **Simpan pengaturan**.
+4. Di **Urutan anggota**, pilih **Abjad** atau **Jabatan**.
+5. Klik **Simpan pengaturan**.
 
 <!-- -->
 
@@ -297,6 +298,8 @@ Footer adalah bagian paling bawah semua halaman. Pengaturannya ada di tab **Kont
 - **Tanpa kartu** menampilkan foto, nama, jabatan, dan kepakaran, tanpa jumlah karya. Di ponsel dua orang per baris.
 - Gaya **Kotak bersudut bulat** memakai foto kotak. Gaya **Bulat** memakai foto bulat berbingkai warna situs, dan sudut kartunya hampir siku.
 - Di ketiga pilihan, anggota yang diklik terbuka di panel kanan.
+- Pimpinan selalu paling depan. Setelah itu, urutan **Abjad** mengikuti nama. Urutan **Jabatan** menampilkan Periset dari jenjang tertinggi, lalu menurut nama, dan yang belum memiliki jabatan paling akhir.
+- Jenjang dibaca dari menu [Jabatan](../buku-3/jabatan.md). Di setiap rumpun, daftarnya harus dimulai dari jenjang terendah.
 
 ![Gambar layar](../../gambar/5-situs-kartu.webp){ width="760" }
 *Tab Anggota di Pengaturan Situs.*
