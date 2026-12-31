@@ -19,7 +19,7 @@ Saya bersedia diundang untuk sosialisasi, demo, atau workshop penggunaan Mariska
 | Workshop pengguna | Praktik mengisi data dan mengelola situs | Setengah hari |
 | Workshop admin | Memasang, mencadangkan, dan memperbarui | Setengah hari |
 
-Isi dan lamanya bisa disesuaikan dengan kebutuhan lembaga Anda.
+Isi dan lamanya bisa disesuaikan dengan kebutuhan lembaga Anda. Jadwal dan biaya dapat dibicarakan bersama.
 
 ## Yang perlu ditulis di undangan
 
