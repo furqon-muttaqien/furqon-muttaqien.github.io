@@ -1,0 +1,56 @@
+{#- Susunan beranda. Tulisannya ada di docs/index.md. -#}
+{% extends "main.html" %}
+{% set m = page.meta %}
+{% block tabs %}
+{{ super() }}
+{% set ekor = '/' if config.use_directory_urls else '.html' %}
+<div class="beranda">
+<section class="b-kepala" data-md-color-scheme="slate">
+  <canvas id="jaringan" aria-hidden="true"></canvas>
+  <div class="b-isi">
+    <h1 id="__skip">{{ m.kepala.judul }}</h1>
+    <p class="b-kalimat">{{ m.kepala.kalimat }}</p>
+    <p>{{ m.kepala.penjelasan }}</p>
+    <div class="b-aksi"><a class="b-tombol" href="{{ ('memasang' ~ ekor) | url }}">Pasang sekarang</a><a class="b-tombol b-garis" href="{{ ('panduan/' ~ ('' if config.use_directory_urls else 'index.html')) | url }}">Lihat panduan</a></div>
+    <p class="b-kecil">{{ m.kepala.catatan }}</p>
+  </div>
+  <button type="button" id="jeda" hidden>Hentikan animasi</button>
+</section>
+<section class="b-layar"><div class="b-isi">
+  <div class="b-tumpuk">
+    <img class="b-jendela" src="{{ 'gambar/situs/pusat-anggota.webp' | url }}" width="1500" height="938" alt="Halaman Anggota di situs publik Mariska">
+    <img class="b-jendela b-dua" src="{{ 'gambar/situs/pusat-dasbor.webp' | url }}" width="1500" height="938" alt="Dasbor di Ruang Kerja Mariska">
+  </div>
+  <h2>{{ m.layar.judul }}</h2>
+  <div class="b-kolom"><div><h3>{{ m.layar.publik }}</h3><p>{{ m.layar.publik_isi }}</p></div><div><h3>{{ m.layar.kerja }}</h3><p>{{ m.layar.kerja_isi }}</p></div></div>
+</div></section>
+<section class="b-muda"><div class="b-isi">
+  <h2>{{ m.keunggulan.judul }}</h2>
+  <ul class="b-kartu">{% for k in m.keunggulan.kartu %}<li class="muncul"><span class="b-ikon">{% include ".icons/" ~ k.ikon ~ ".svg" %}</span><h3>{{ k.judul }}</h3><p>{{ k.isi }}</p></li>{% endfor %}</ul>
+  <p><a href="{{ ('fitur' ~ ekor) | url }}">Lihat semua fitur</a></p>
+</div></section>
+<section><div class="b-isi">
+  <h2>{{ m.mode.judul }}</h2><p class="b-antar">{{ m.mode.penjelasan }}</p>
+  <div class="b-kolom">
+    <div class="muncul"><img class="b-jendela" loading="lazy" src="{{ 'gambar/situs/kelompok-beranda.webp' | url }}" width="1500" height="938" alt="Beranda situs dalam mode Kelompok Riset"><h3>{{ m.mode.kelompok }}</h3><p>{{ m.mode.kelompok_isi }}</p></div>
+    <div class="muncul"><img class="b-jendela" loading="lazy" src="{{ 'gambar/situs/pusat-beranda.webp' | url }}" width="1500" height="938" alt="Beranda situs dalam mode Pusat Riset"><h3>{{ m.mode.pusat }}</h3><p>{{ m.mode.pusat_isi }}</p></div>
+  </div>
+</div></section>
+<section class="b-teal"><div class="b-isi">
+  <h2>{{ m.pasang.judul }}</h2>
+  <ol class="b-langkah">{% for l in m.pasang.langkah %}<li><h3>{{ l.judul }}</h3><p>{{ l.isi }}</p>{% if l.perintah %}<div class="b-perintah"><code>{{ l.perintah }}</code><button type="button">Salin</button></div>{% endif %}</li>{% endfor %}</ol>
+  <p><a href="{{ ('memasang' ~ ekor) | url }}">Baca langkah lengkapnya</a></p>
+</div></section>
+<section class="b-undang"><div class="b-isi b-sejajar">
+  <div><h2>{{ m.undang.judul }}</h2><p class="b-antar">{{ m.undang.isi }}</p></div>
+  <a class="b-tombol b-isi-teal" href="{{ ('undang-kami' ~ ekor) | url }}">{{ m.undang.tombol }}</a>
+</div></section>
+<section class="b-penutup"><div class="b-isi">
+  <h2>{{ m.penutup.judul }}</h2><p class="b-antar">{{ m.penutup.isi }}</p>
+  <div class="b-aksi"><a class="b-tombol" href="{{ ('unduhan' ~ ekor) | url }}">Unduh manual</a><a class="b-tombol b-garis" href="{{ ('lisensi' ~ ekor) | url }}">Baca lisensi</a></div>
+  <p>Kontak: <a href="mailto:{{ m.penutup.kontak }}">{{ m.penutup.kontak }}</a></p>
+</div></section>
+</div>
+{% endblock %}
+{% block site_nav %}{{ super() }}{% endblock %}
+{% block container %}{% endblock %}

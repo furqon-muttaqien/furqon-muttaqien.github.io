@@ -1,0 +1,38 @@
+name: Terbitkan situs
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  situs:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://furqon-muttaqien.github.io/mariska-project/
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Membuat situs
+        run: |
+          pip install -r mariska-project/requirements.txt
+          cd mariska-project
+          zensical build --clean
+          (cd docs/unduh && zip -q ../../site/unduh/Manual-Mariska.zip *.docx *.pptx)
+          mkdir -p ../terbit
+          mv site ../terbit/mariska-project
+          cp ../terbit/mariska-project/404.html ../terbit/404.html
+          echo '<!DOCTYPE html><html lang="id"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/mariska-project/"><title>Mariska</title><a href="/mariska-project/">Buka situs Mariska</a></html>' > ../terbit/index.html
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: terbit
+      - uses: actions/deploy-pages@v5

@@ -1,0 +1,72 @@
+/* Warna dan huruf Mariska, lalu tata letak beranda (semua kelas berawalan b-). */
+@font-face{font-family:"Schibsted Grotesk";src:url(huruf-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(huruf-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+:root{--md-text-font:"Schibsted Grotesk";--teal:#0c5b66;--gelap:#073b43;--emas:#e0b93f}
+[data-md-color-primary=custom]{--md-primary-fg-color:#0c5b66;--md-primary-fg-color--light:#2d7a85;--md-primary-fg-color--dark:#073b43;--md-typeset-a-color:#0c5b66}
+[data-md-color-accent=custom]{--md-accent-fg-color:#0f7886;--md-accent-fg-color--transparent:#0f78861a}
+[data-md-color-scheme=slate][data-md-color-primary=custom]{--md-typeset-a-color:#7cc7d1}
+[data-md-color-scheme=slate][data-md-color-accent=custom]{--md-accent-fg-color:#9adbe3}
+.md-typeset h1{font-weight:800;letter-spacing:-.02em;color:var(--md-default-fg-color)}
+.md-typeset h2{font-weight:700}
+.untuk{margin:0 0 .2rem;color:var(--md-default-fg-color--light);font-size:.7rem}
+/* Gambar layar di panduan: keterangan miring di bawahnya. */
+.md-typeset p:has(>img[width]),.md-typeset p:has(>a.glightbox){margin:1.2em 0 1.6em}
+.md-typeset img[width]{display:block;height:auto;border:1px solid var(--md-default-fg-color--lightest);border-radius:.3rem}
+.md-typeset p:has(>img[width])>br,.md-typeset p:has(>a.glightbox)>br{display:none}
+.md-typeset p:has(>img[width])>em,.md-typeset p:has(>a.glightbox)>em{display:block;margin-top:.5rem;font-style:normal;font-size:.7rem;color:var(--md-default-fg-color--light)}
+.md-typeset table:not([class]) td:first-child{font-weight:600}
+.buku-daftar ul{list-style:none;margin:0;padding:0}
+/* Beranda */
+.beranda{--b-dasar:var(--md-default-bg-color);--b-tinta:var(--md-default-fg-color);--b-redup:color-mix(in srgb,var(--md-default-fg-color) 78%,transparent);--b-muda:#e8f2f3;font-size:.85rem;line-height:1.6;color:var(--b-tinta);overflow-x:clip}
+[data-md-color-scheme=slate] .beranda{--b-muda:#0f2327}
+.beranda *{box-sizing:border-box;min-width:0}
+.beranda section{padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative}
+.b-isi{max-width:61rem;margin:0 auto;padding:0 max(1rem,3vw);position:relative}
+.beranda h1,.beranda h2,.beranda h3{margin:0;line-height:1.12;text-wrap:balance}
+.beranda h2{font-size:clamp(1.35rem,3.2vw,1.95rem);font-weight:750;letter-spacing:-.015em}
+.beranda h3{font-size:1.05rem;font-weight:700;margin-bottom:.35rem}
+.beranda p{margin:0 0 .8rem;max-width:36rem}
+.beranda img{display:block;max-width:100%;height:auto}
+.beranda a:not(.b-tombol){color:var(--md-typeset-a-color);text-decoration:underline;text-underline-offset:.2em}
+.beranda :focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+.b-antar{color:var(--b-redup);font-size:.95rem;margin-top:.7rem!important}
+.b-kepala{background:radial-gradient(120% 130% at 78% 20%,#0f6b78 0,#0a4a54 38%,#062f36 80%);color:#fff;padding:clamp(3.4rem,10vw,7rem) 0 clamp(9rem,21vw,15rem)!important;overflow:hidden}
+#jaringan{position:absolute;inset:0;width:100%;height:100%}
+.b-kepala .b-isi{text-align:center;pointer-events:none}.b-kepala .b-isi a{pointer-events:auto}
+.b-kepala h1{font-size:clamp(3rem,10vw,5.6rem);font-weight:850;letter-spacing:-.045em;line-height:1;color:#fff}
+.b-kepala .b-isi::before{content:"";position:absolute;inset:-2rem 12%;background:radial-gradient(closest-side,#0a4650e6 35%,#0a465000);z-index:0}.b-kepala .b-isi>*{position:relative;z-index:1}
+.b-kepala p{margin:1rem auto 0;color:#d9ecee;max-width:32rem}
+.b-kepala .b-kalimat{font-size:clamp(1.15rem,3vw,1.6rem);font-weight:650;line-height:1.25;color:#fff;margin-top:.9rem;text-wrap:balance}
+.b-kepala .b-kecil{font-size:.72rem;color:#b9d7db}
+.b-aksi{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.5rem 0 1rem}.b-kepala .b-aksi{justify-content:center;margin-bottom:0}
+.b-tombol{display:inline-flex;align-items:center;justify-content:center;min-height:2.4rem;padding:.45rem 1.25rem;border-radius:.45rem;background:#fff;color:var(--gelap);border:2px solid #fff;font-weight:700;font-size:.82rem;transition:background .15s,color .15s}
+.b-tombol:hover{background:#d5ebee;border-color:#d5ebee}
+.b-garis{background:#062f3699;color:#fff;border-color:#86b9c0}.b-garis:hover{background:var(--teal);color:#fff;border-color:#fff}
+#jeda{position:absolute;right:max(1rem,3vw);top:.8rem;min-height:2.2rem;padding:.3rem .8rem;border:1px solid #ffffff55;border-radius:.4rem;background:#062f36b0;color:#fff;font:600 .68rem "Schibsted Grotesk",sans-serif;cursor:pointer}
+.b-layar{padding-top:0!important}
+.b-tumpuk{position:relative;margin-top:clamp(-12.5rem,-17vw,-6.5rem);padding-bottom:clamp(2.5rem,9vw,6rem);margin-bottom:clamp(1.6rem,4vw,2.8rem)}
+.b-jendela{border-radius:.5rem;border:1px solid #cfdcde;box-shadow:0 1rem 2.6rem #04242a38}
+.b-tumpuk .b-jendela{width:80%}.b-tumpuk .b-dua{position:absolute;right:0;bottom:0;width:52%}
+.b-kolom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.4rem,4vw,2.8rem);margin-top:1.6rem}.b-kolom .b-jendela{margin-bottom:1.1rem}.b-kolom p{color:var(--b-redup)}
+.b-muda{background:var(--b-muda)}
+.b-kartu{list-style:none;margin:1.8rem 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.b-kartu li{background:var(--b-dasar);border-radius:.6rem;padding:1.4rem 1.3rem 1rem;transition:translate .25s,box-shadow .25s}
+.b-kartu li:hover{translate:0 -.2rem;box-shadow:0 .6rem 1.6rem #04242a22}
+.b-kartu p{color:var(--b-redup)}
+.b-ikon{display:flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;border-radius:.5rem;background:var(--teal);color:#fff;margin-bottom:.9rem}.b-ikon svg{width:1.25rem;height:1.25rem}
+.b-teal{background:var(--teal);color:#fff}.b-teal p{color:#d9ecee}.beranda .b-teal a:not(.b-tombol),.beranda .b-penutup a:not(.b-tombol){color:#fff}
+.b-langkah{list-style:none;counter-reset:l;margin:1.8rem 0 1rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.2rem,3vw,2.2rem)}
+.b-langkah li{counter-increment:l;display:flex;flex-direction:column}.b-langkah li::before{content:counter(l);font-size:2.3rem;font-weight:800;line-height:1;color:var(--emas);margin-bottom:.7rem}
+.b-perintah{margin-top:auto;background:#062a30;border-radius:.45rem;padding:.7rem .8rem;display:flex;gap:.6rem;align-items:flex-start}.b-perintah code{flex:1;font:.68rem/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;color:#e6f3f4}
+.b-perintah button{flex:none;min-height:1.9rem;padding:.2rem .6rem;border:1px solid #6d9fa7;border-radius:.35rem;color:#fff;font:600 .68rem "Schibsted Grotesk",sans-serif;cursor:pointer}.b-perintah button:hover{background:var(--teal)}
+.b-sejajar{display:flex;align-items:center;justify-content:space-between;gap:1.5rem 3rem;flex-wrap:wrap}.b-sejajar>div{flex:1 1 22rem}
+.b-undang{background:var(--b-dasar)}.b-isi-teal{background:var(--teal);color:#fff;border-color:var(--teal)}.b-isi-teal:hover{background:var(--gelap);color:#fff;border-color:var(--gelap)}
+.b-penutup{background:var(--gelap);color:#fff}.b-penutup p{color:#d9ecee}
+/* Hanya disembunyikan jika skripnya berjalan, jadi tetap terbaca tanpa JavaScript. */
+.gerak .muncul{opacity:0;transform:translateY(1.2rem)}.gerak .muncul.tampak{opacity:1;transform:none;transition:opacity .6s,transform .6s,translate .25s,box-shadow .25s}
+/* Di beranda, wadah isi biasa tidak dipakai. */
+.md-container:has(>.beranda)>.md-main,.md-container:has(>.beranda)~.md-footer .md-footer__inner{display:none}
+@media(max-width:60em){.b-kartu{grid-template-columns:repeat(2,minmax(0,1fr))}.b-langkah{grid-template-columns:minmax(0,1fr)}.b-perintah{margin-top:.2rem}}
+@media(max-width:40em){.b-kartu,.b-kolom{grid-template-columns:minmax(0,1fr)}.b-tumpuk .b-jendela{width:94%}.b-tumpuk .b-dua{width:64%}.b-kepala{padding-top:4.2rem!important}}
+@media(prefers-reduced-motion:reduce){.b-kartu li,.b-tombol{transition:none}}
+.md-typeset img.layar{width:100%;max-width:50rem;box-shadow:0 .6rem 1.8rem #04242a22}

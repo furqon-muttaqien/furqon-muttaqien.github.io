@@ -1,0 +1,162 @@
+# Pengaturan situs Mariska. Penjelasannya: https://zensical.org/docs/
+[project]
+site_name = "Mariska"
+site_url = "https://furqon-muttaqien.github.io/mariska-project/"
+site_description = "Aplikasi untuk situs dan catatan riset: karya, anggota, kerja sama, hibah, Rekap, dan Monev, untuk kelompok riset dan pusat riset."
+site_author = "Furqon Hensan Muttaqien"
+copyright = "© 2026 Furqon Hensan Muttaqien. Semua nama, dokumen, dan nilai dana di gambar adalah data contoh."
+# Tujuan ikon pensil di setiap halaman.
+repo_url = "https://github.com/furqon-muttaqien/furqon-muttaqien.github.io"
+edit_uri = "edit/main/mariska-project/docs/"
+extra_css = ["gaya/mariska.css"]
+extra_javascript = ["skrip/mariska.js"]
+
+# Urutan menu. Urutan di sini juga menjadi urutan bab di buku Word dan PowerPoint.
+nav = [
+  { "Beranda" = "index.md" },
+  { "Fitur" = "fitur.md" },
+  { "Memasang" = "memasang.md" },
+  { "Panduan" = [
+    "panduan/index.md",
+    { "1. Pemasangan dan Perawatan" = [
+      "panduan/buku-1/index.md",
+      "panduan/buku-1/persiapan.md",
+      "panduan/buku-1/memasang-di-laptop.md",
+      "panduan/buku-1/memasang-di-server.md",
+      "panduan/buku-1/pengaturan-awal-di-browser.md",
+      "panduan/buku-1/perintah-sehari-hari.md",
+      "panduan/buku-1/memperbarui.md",
+      "panduan/buku-1/cadangan-dan-pemulihan.md",
+      "panduan/buku-1/salinan-cadangan-di-server-lain.md",
+      "panduan/buku-1/memasang-prototipe.md",
+      "panduan/buku-1/mengatasi-masalah.md",
+      "panduan/buku-1/pertanyaan-yang-sering-muncul.md",
+    ] },
+    { "2. Dasar Ruang Kerja" = [
+      "panduan/buku-2/index.md",
+      "panduan/buku-2/mengenal-ruang-kerja.md",
+      "panduan/buku-2/masuk-ke-ruang-kerja.md",
+      "panduan/buku-2/menu-foto-profil.md",
+      "panduan/buku-2/dasbor.md",
+      "panduan/buku-2/rekap.md",
+      "panduan/buku-2/monev.md",
+      "panduan/buku-2/profil-dan-bimbingan.md",
+      "panduan/buku-2/anggota.md",
+      "panduan/buku-2/keranjang-sampah.md",
+      "panduan/buku-2/kebiasaan-yang-sama-di-semua-menu.md",
+      "panduan/buku-2/pertanyaan-yang-sering-muncul.md",
+    ] },
+    { "3. Master Data" = [
+      "panduan/buku-3/index.md",
+      "panduan/buku-3/mengenal-master-data.md",
+      "panduan/buku-3/mitra.md",
+      "panduan/buku-3/skema-pendanaan.md",
+      "panduan/buku-3/bentuk-kerja-sama.md",
+      "panduan/buku-3/topik-karya.md",
+      "panduan/buku-3/kepakaran.md",
+      "panduan/buku-3/jabatan.md",
+      "panduan/buku-3/kategori-luaran.md",
+      "panduan/buku-3/kelompok-riset.md",
+      "panduan/buku-3/pertanyaan-yang-sering-muncul.md",
+    ] },
+    { "4. Riset dan Kemitraan" = [
+      "panduan/buku-4/index.md",
+      "panduan/buku-4/alur-riset-di-ruang-kerja.md",
+      "panduan/buku-4/kerja-sama.md",
+      "panduan/buku-4/hibah.md",
+      "panduan/buku-4/sk-pendanaan.md",
+      "panduan/buku-4/proyek-riset.md",
+      "panduan/buku-4/naskah-berjalan.md",
+      "panduan/buku-4/menambah-karya.md",
+      "panduan/buku-4/mengelola-karya.md",
+      "panduan/buku-4/pertanyaan-yang-sering-muncul.md",
+    ] },
+    { "5. Kabar dan Galeri" = [
+      "panduan/buku-5/index.md",
+      "panduan/buku-5/mengenal-kabar-dan-galeri.md",
+      "panduan/buku-5/menulis-kabar.md",
+      "panduan/buku-5/mengelola-kabar.md",
+      "panduan/buku-5/galeri.md",
+      "panduan/buku-5/pertanyaan-yang-sering-muncul.md",
+    ] },
+    { "6. Administrasi Situs" = [
+      "panduan/buku-6/index.md",
+      "panduan/buku-6/akun.md",
+      "panduan/buku-6/pimpinan.md",
+      "panduan/buku-6/pengaturan-situs.md",
+      "panduan/buku-6/mode-pusat-riset.md",
+      "panduan/buku-6/kunci-dan-layanan.md",
+      "panduan/buku-6/api-untuk-sistem-lain.md",
+      "panduan/buku-6/server-lain.md",
+      "panduan/buku-6/catatan-aktivitas.md",
+      "panduan/buku-6/pemeriksaan-berkala.md",
+      "panduan/buku-6/pertanyaan-yang-sering-muncul.md",
+    ] },
+  ] },
+  { "Unduhan" = "unduhan.md" },
+  { "Undang Kami" = "undang-kami.md" },
+  { "Versi dan kontak" = "versi.md" },
+  { "Lisensi" = "lisensi.md" },
+]
+
+[project.theme]
+language = "id"
+custom_dir = "overrides"
+logo = "gambar/logo.png"
+favicon = "gambar/logo.png"
+font = false
+features = [
+  "content.action.edit",
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.path",
+  "navigation.prune",
+  "navigation.tabs",
+  "navigation.top",
+  "search.highlight",
+  "toc.follow",
+]
+
+[project.theme.icon]
+edit = "lucide/pencil"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Ganti ke mode terang"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Ganti ke mode gelap"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Ikuti pengaturan perangkat"
+
+[project.extra]
+generator = false
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+toc.permalink_title = "Tautan ke bagian ini"
+pymdownx.details = {}
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.magiclink = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
