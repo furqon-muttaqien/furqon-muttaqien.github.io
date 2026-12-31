@@ -62,6 +62,15 @@ pasang:
     - judul: Isi di browser
       isi: Buka alamat yang ditampilkan, lalu isi nama, logo, warna, dan akun pertama. Data contoh bisa langsung dinyalakan.
 
+# Untuk menambah situs, salin tiga baris mulai dari tanda "-" (nama, alamat, isi), lalu tempel di bawahnya dengan spasi yang sama.
+pengguna:
+  judul: Digunakan oleh
+  penjelasan: Situs yang sudah berjalan memakai Mariska.
+  situs:
+    - nama: ACMath
+      alamat: https://acmath.brin.go.id
+      isi: Kelompok Riset Matematika Komputasi dan Terapan (ACM), Pusat Riset Komputasi, BRIN.
+
 undang:
   judul: Ingin mengenal Mariska lebih dekat?
   isi: Saya bersedia diundang untuk sosialisasi, demo, atau workshop penggunaan Mariska di lembaga Anda, secara daring maupun luring.

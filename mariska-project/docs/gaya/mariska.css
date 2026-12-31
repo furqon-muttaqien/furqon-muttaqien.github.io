@@ -53,6 +53,7 @@
 .b-kartu li{background:var(--b-dasar);border-radius:.6rem;padding:1.4rem 1.3rem 1rem;transition:translate .25s,box-shadow .25s}
 .b-kartu li:hover{translate:0 -.2rem;box-shadow:0 .6rem 1.6rem #04242a22}
 .b-kartu p{color:var(--b-redup)}
+.b-pengguna{margin-top:0;align-items:center}.b-pengguna .b-kartu{margin:0;grid-template-columns:minmax(0,1fr)}
 .b-ikon{display:flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;border-radius:.5rem;background:var(--teal);color:#fff;margin-bottom:.9rem}.b-ikon svg{width:1.25rem;height:1.25rem}
 .b-teal{background:var(--teal);color:#fff}.b-teal p{color:#d9ecee}.beranda .b-teal a:not(.b-tombol),.beranda .b-penutup a:not(.b-tombol){color:#fff}
 .b-langkah{list-style:none;counter-reset:l;margin:1.8rem 0 1rem;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.2rem,3vw,2.2rem)}
