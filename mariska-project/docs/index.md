@@ -67,7 +67,7 @@ pengguna:
   judul: Digunakan oleh
   penjelasan: Situs yang sudah berjalan memakai Mariska.
   situs:
-    - nama: ACMath
+    - nama: ACM
       alamat: https://acmath.brin.go.id
       isi: Kelompok Riset Matematika Komputasi dan Terapan (ACM), Pusat Riset Komputasi, BRIN.
 
