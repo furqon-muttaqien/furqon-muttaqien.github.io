@@ -10,7 +10,7 @@ hide:
 kepala:
   judul: Mariska
   kalimat: Manajemen Riset dan Karya
-  penjelasan: CMS (sistem pengelola konten) untuk kelompok riset dan pusat riset. Situs dan monitoring riset dalam satu aplikasi. Karya, kerja sama, dan hibah cukup dicatat sekali, lalu tampil di situs dan terhitung di laporan.
+  penjelasan: CMS (sistem pengelola konten) untuk laboratorium, kelompok keahlian, kelompok riset, dan pusat riset. Situs dan monitoring riset dalam satu aplikasi. Karya, kerja sama, dan hibah cukup dicatat sekali, lalu tampil di situs dan terhitung di laporan.
   catatan: Tanpa biaya untuk lembaga riset, pendidikan, pemerintah, dan nirlaba.
 
 layar:
