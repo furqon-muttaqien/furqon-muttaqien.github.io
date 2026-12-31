@@ -9,8 +9,8 @@ hide:
 
 kepala:
   judul: Mariska
-  kalimat: Situs dan catatan riset dalam satu aplikasi
-  penjelasan: Untuk kelompok riset dan pusat riset. Karya, kerja sama, dan hibah cukup dicatat sekali, lalu tampil di situs dan terhitung di laporan.
+  kalimat: Manajemen riset dan karya
+  penjelasan: Untuk pengelolaan kelompok riset dan pusat riset. Karya, kerja sama, dan hibah cukup dicatat sekali, lalu tampil di situs dan terhitung di laporan.
   catatan: Tanpa biaya untuk lembaga riset, pendidikan, pemerintah, dan nirlaba.
 
 layar:
