@@ -9,6 +9,7 @@ untuk: Reader
 Daftar ini berisi jenjang jabatan yang dipilih di profil Periset. Isi awalnya jenjang jabatan di BRIN, dan bisa disesuaikan dengan lembaga Anda, misalnya Asisten Ahli, Lektor, Lektor Kepala, dan Guru Besar.
 
 - Urutan di sini sama dengan urutan pilihan di form profil.
+- Di setiap rumpun, urutkan dari jenjang terendah ke tertinggi. Halaman Anggota menampilkan jenjang tertinggi lebih dulu.
 - Kolom **Dipakai** menunjukkan jumlah orang yang memakainya.
 
 !!! note "Catatan"

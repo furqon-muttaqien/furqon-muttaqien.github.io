@@ -9,6 +9,14 @@ hide:
 
 Yang terbaru ada di atas.
 
+## Urutan anggota menurut jabatan
+
+1 Januari 2027
+
+- Halaman Anggota menampilkan pimpinan, lalu Periset menurut jenjang jabatan dari yang tertinggi, lalu menurut nama.
+- Jenjang dibaca dari urutan di menu Jabatan. Di setiap rumpun, daftarnya dimulai dari jenjang terendah.
+- Jumlah proyek di Sering berkolaborasi dengan kini tampil lengkap. Sebelumnya angka 1 di depan hilang.
+
 ## Halaman yang ditampilkan dan Bergabung
 
 1 Januari 2027
