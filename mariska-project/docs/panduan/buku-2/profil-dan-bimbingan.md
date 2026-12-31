@@ -101,7 +101,7 @@ Profil selain Periset memerlukan minimal satu pembimbing dari situs ini sebelum 
 - Pimpinan tampil paling depan dan berlabel. Ketua berbingkai emas, dan Kepala Pusat Riset berbingkai emas ganda dengan mahkota.
 - Di mode Pusat Riset, setiap Kelompok Riset memiliki tabnya sendiri.
 - Pengunjung bisa mencari nama atau kepakaran, dan memilih kategori anggota.
-- Kartunya bisa berukuran lain atau tanpa kartu, sesuai pilihan Reader di Pengaturan Situs.
+- Kartunya bisa berukuran lain, bergaya bulat, atau tanpa kartu, sesuai pilihan Reader di Pengaturan Situs.
 - Anggota yang diklik membuka panel dari kanan. **Buka halaman lengkap** menuju halaman profilnya.
 - **Sering berkolaborasi dengan** memuat paling banyak enam anggota.
 

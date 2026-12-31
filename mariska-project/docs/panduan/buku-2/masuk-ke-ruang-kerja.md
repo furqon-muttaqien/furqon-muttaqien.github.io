@@ -6,7 +6,7 @@ untuk: Semua level
 
 ## Masuk sehari-hari
 
-1. Klik **Ruang Kerja** di bagian atas situs.
+1. Klik **Ruang Kerja** di bagian atas situs. Nama tombolnya bisa berbeda jika diganti Reader.
 2. Isi email dan kata sandi.
 3. Centang **Saya bukan robot** dan tunggu sampai muncul tulisan Terverifikasi.
 4. Klik **Masuk**.

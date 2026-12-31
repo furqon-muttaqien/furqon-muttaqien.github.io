@@ -15,7 +15,7 @@ Satu berkas untuk Ubuntu dan Debian, di laptop maupun server. Baca dulu [cara me
 
 ## Semua buku sekaligus
 
-Satu zip berisi enam buku dalam Word dan PowerPoint, edisi Desember 2026.
+Satu zip berisi enam buku dalam Word dan PowerPoint, edisi Januari 2027.
 
 <a class="md-button md-button--primary" href="unduh/Manual-Mariska.zip" download>Unduh semua buku</a>
 

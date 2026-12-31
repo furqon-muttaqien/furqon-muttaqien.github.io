@@ -74,7 +74,7 @@ Akun ini memiliki level Reader, yang bisa mengatur seluruh situs.
 | No | Pekerjaan | Tempatnya |
 | --- | --- | --- |
 | 1 | Simpan kata sandi cadangan di luar server | ./mariska cadangan sandi |
-| 2 | Lengkapi kontak, teks Beranda, dan halaman Profil | Pengaturan Situs, [Buku 6](../buku-6/index.md) |
+| 2 | Lengkapi kontak, teks Beranda, dan halaman Profil, lalu pilih tampilan dan halaman yang ditampilkan | Pengaturan Situs, [Buku 6](../buku-6/index.md) |
 | 3 | Sesuaikan Jabatan dan Kategori Luaran dengan lembaga Anda | Master Data, [Buku 3](../buku-3/index.md) |
 | 4 | Untuk Pusat Riset, tambahkan semua Kelompok Riset | Master Data, [Buku 3](../buku-3/index.md) |
 | 5 | Buat akun Reader kedua, lalu akun anggota lain | Akun, [Buku 6](../buku-6/index.md) |

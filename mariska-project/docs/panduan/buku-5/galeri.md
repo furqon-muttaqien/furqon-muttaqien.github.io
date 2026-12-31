@@ -78,7 +78,7 @@ Album diatur oleh pembuatnya, Tutor, dan Reader.
 
 ## Watermark dan hasilnya di situs
 
-- Watermark berupa logo kecil dan alamat situs di kanan bawah foto.
+- Watermark berupa logo kecil dan alamat situs di kanan bawah foto, atau gambar sendiri yang diunggah Reader di **Pengaturan Situs**, tab **Identitas**.
 - Foto asli tetap disimpan tanpa watermark. Jadi, watermark bisa dimatikan atau dinyalakan kapan saja.
 - Pengunjung membuka album sebagai slideshow dengan keterangan dan nomor urut foto.
 

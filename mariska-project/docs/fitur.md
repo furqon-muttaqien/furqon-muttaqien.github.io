@@ -54,6 +54,18 @@ Mariska adalah CMS khusus riset. Berikut yang bisa dilakukan pengunjung, anggota
 
 ![Halaman Kabar di situs publik](gambar/situs/pusat-kabar.webp){ .layar loading="lazy" width="1500" height="938" }
 
+## Tampilan yang mengikuti lembaga Anda
+
+- Pilih satu dari enam huruf, warna footer, gaya judul Ringkas atau Tinggi, dan gaya kartu anggota Bulat atau Kotak.
+- Setiap menu bisa memiliki warna, motif, atau fotonya sendiri. Motifnya bisa diam, bergerak di Beranda saja, atau di semua halaman.
+- Halaman masuk bisa memakai foto latar dan tulisan sendiri. Nama tombol Ruang Kerja dan gambar watermark juga bisa diganti.
+- Nyalakan hanya halaman yang diperlukan, termasuk halaman Bergabung untuk calon mahasiswa TA, magang, dan postdoctoral.
+- Instansi di footer bisa berbeda dari instansi di Ruang Kerja.
+
+![Halaman Katalog Karya dengan judul Tinggi dan warna sendiri](gambar/situs/kelompok-tampilan.webp){ .layar loading="lazy" width="1500" height="938" }
+
+[Baca panduan Pengaturan Situs](panduan/buku-6/pengaturan-situs.md)
+
 ## Kelompok Riset atau Pusat Riset
 
 Aplikasinya sama. Yang berbeda adalah susunan anggota dan siapa yang mengelolanya.

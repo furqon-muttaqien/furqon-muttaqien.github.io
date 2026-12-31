@@ -6,9 +6,9 @@ untuk: Semua level
 
 ## Situs publik dan Ruang Kerja
 
-Situs Mariska terdiri dari dua bagian. **Situs publik** bisa dibuka siapa saja dan berisi Beranda, Profil, Katalog Karya, Anggota, Riset & Mitra, Kabar, dan Galeri. **Ruang Kerja** hanya untuk anggota yang memiliki akun, dan dipakai untuk mengisi situs.
+Situs Mariska terdiri dari dua bagian. **Situs publik** bisa dibuka siapa saja dan berisi Beranda, Profil, Katalog Karya, Anggota, Riset & Mitra, Kabar, dan Galeri, serta halaman Bergabung jika dinyalakan. Reader memilih halaman yang tampil. **Ruang Kerja** hanya untuk anggota yang memiliki akun, dan dipakai untuk mengisi situs.
 
-- Buka Ruang Kerja dengan tombol **Ruang Kerja** di bagian atas situs.
+- Buka Ruang Kerja dengan tombol **Ruang Kerja** di bagian atas situs. Reader bisa mengganti nama tombolnya.
 - Dari Ruang Kerja, klik **Lihat Situs** di kanan atas. Situs terbuka di tab baru.
 - Yang Anda tulis baru tampil di situs publik setelah diterbitkan.
 - Dokumen, nilai dana, narahubung, dan Naskah Berjalan tidak pernah tampil di situs publik.
