@@ -2,7 +2,7 @@
 [project]
 site_name = "Mariska"
 site_url = "https://furqon-muttaqien.github.io/mariska-project/"
-site_description = "Aplikasi untuk situs dan catatan riset: karya, anggota, kerja sama, hibah, Rekap, dan Monev, untuk kelompok riset dan pusat riset."
+site_description = "Mariska adalah CMS untuk kelompok riset dan pusat riset: karya, anggota, kerja sama, hibah, Rekap, dan Monev."
 site_author = "Furqon Hensan Muttaqien"
 copyright = "© 2026 Furqon Hensan Muttaqien. Semua nama, dokumen, dan nilai dana di gambar adalah data contoh."
 # Tujuan ikon pensil di setiap halaman.
