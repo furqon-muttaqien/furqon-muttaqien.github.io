@@ -16,4 +16,7 @@ untuk: Reader, dan Tutor untuk menu Akun
 | Anggota meminta server aplikasinya ditambahkan. | Pastikan pemilik aplikasinya dikenal dan setuju, lalu daftarkan di Server Lain. |
 | Tombol Isi otomatis dari PDF tidak ada. | Isi key AI di Pengaturan Situs, tab Kunci dan Layanan. |
 | Sistem lain mendapat jawaban bahwa key tidak berlaku. | Periksa apakah API menyala, key belum berakhir atau dicabut, dan alamat IP-nya sesuai. |
+| Halaman Bergabung tidak ada di menu situs. | Nyalakan di Pengaturan Situs, tab Halaman, lalu simpan. |
+| Halaman yang dibuka malah menuju Beranda. | Halaman itu dimatikan di Pengaturan Situs, tab Halaman. |
+| Motif tidak bergerak. | Periksa Gerakkan motif di tab Tampilan Atas. Latar foto tidak bergerak, dan motif tetap diam di perangkat yang animasinya dimatikan. |
 | Perubahan di Pengaturan Situs belum terlihat. | Pastikan sudah menekan Simpan pengaturan, lalu muat ulang halaman situsnya. |

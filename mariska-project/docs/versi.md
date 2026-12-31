@@ -9,6 +9,27 @@ hide:
 
 Yang terbaru ada di atas.
 
+## Halaman yang ditampilkan dan Bergabung
+
+1 Januari 2027
+
+- Setiap halaman publik selain Beranda bisa dimatikan tanpa menghapus datanya.
+- Halaman Bergabung untuk calon mahasiswa TA, magang, dan postdoctoral. Halaman ini mati sejak awal.
+- Tulisan kecil di atas nama pada halaman masuk.
+- Instansi di footer terpisah dari instansi di Ruang Kerja.
+- Gerakkan motif: Mati, Beranda saja, atau Semua halaman.
+
+## Sembilan pilihan tampilan
+
+1 Januari 2027
+
+- Foto latar halaman masuk, nama tombol Ruang Kerja, dan gambar watermark sendiri.
+- Gaya judul Ringkas atau Tinggi, dan warna judul untuk setiap menu.
+- Enam pilihan huruf.
+- Warna footer bebas dan nama singkat di footer.
+- Gaya kartu anggota Bulat atau Kotak.
+- Tampilan situs yang sudah berjalan tidak berubah sampai pilihannya diganti.
+
 ## Kategori Luaran, key, dan API
 
 31 Desember 2026
