@@ -63,7 +63,7 @@ Fellow melihat proyek yang ia tanggung jawabi. Tutor dan Reader melihat semuanya
 1. Pilih institusinya, atau klik tanda tambah untuk yang belum ada.
 2. Bagian ini boleh kosong dan diisi belakangan.
 
-Setelah proyeknya terbit, logo atau nama institusinya tampil di **Mitra dan Kolaborator** di situs tanpa menyebut proyeknya. Institusi dari proyek tertutup tidak tampil.
+Setelah proyeknya terbit, logo atau nama institusinya tampil di bagian **Mitra** di menu **Kegiatan Riset** tanpa menyebut proyeknya. Institusi dari proyek tertutup tidak tampil.
 
 !!! note "Catatan"
 
