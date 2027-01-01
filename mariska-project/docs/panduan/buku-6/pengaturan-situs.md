@@ -144,7 +144,7 @@ Keduanya ada di bagian atas tab **Tampilan Atas** dan berlaku untuk semua menu, 
 | Gaya judul halaman | Tinggi | Judul di tengah dengan ikon menunya, sekitar dua kali lebih tinggi |
 | Gerakkan motif | Mati | Motif diam di semua halaman |
 | Gerakkan motif | Beranda saja | Motif hanya bergerak di Beranda |
-| Gerakkan motif | Semua halaman | Motif bergerak di semua halaman. Di luar Beranda geraknya lebih pelan dan lebih samar |
+| Gerakkan motif | Semua halaman | Motif bergerak di semua halaman, sama seperti di Beranda |
 
 - Gaya judul tidak mengubah Beranda.
 - Latar foto tidak bergerak. Motif juga tetap diam bagi pengunjung yang mematikan animasi di perangkatnya.

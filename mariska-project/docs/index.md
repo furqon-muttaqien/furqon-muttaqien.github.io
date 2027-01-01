@@ -16,7 +16,7 @@ kepala:
 layar:
   judul: Satu bagian untuk pengunjung, satu untuk anggota
   publik: Situs publik
-  publik_isi: Profil, Katalog Karya, Anggota, Riset & Mitra, Kabar, dan Galeri, dalam bahasa Indonesia dan Inggris.
+  publik_isi: Profil, Katalog Karya, Anggota, Kegiatan Riset, Kabar, dan Galeri, dalam bahasa Indonesia dan Inggris.
   kerja: Ruang Kerja
   kerja_isi: Tempat anggota mengisi situs. Nilai dana, SK, dan naskah yang belum terbit tidak pernah tampil di situs publik.
 

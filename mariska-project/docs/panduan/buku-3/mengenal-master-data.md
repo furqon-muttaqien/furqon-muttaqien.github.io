@@ -11,7 +11,7 @@ Master Data adalah kumpulan pilihan yang dipakai di form lain. Dengan daftar yan
 <!-- lebar: 24 40 36 -->
 | Menu | Dipakai di | Tampil di situs |
 | --- | --- | --- |
-| Mitra | Kerja sama, hibah, dan proyek riset | Nama dan logo di Riset & Mitra |
+| Mitra | Kerja sama, hibah, dan proyek riset | Nama dan logo di Kegiatan Riset |
 | Skema Pendanaan | Pendanaan internal proyek riset | Tidak |
 | Bentuk Kerja Sama | Kerja sama dan hibah riset | Ya, di rincian kerja sama |
 | Topik Karya | Karya, proyek riset, dan kerja sama | Ya, sebagai saringan |

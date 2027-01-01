@@ -9,6 +9,15 @@ hide:
 
 Yang terbaru ada di atas.
 
+## Menu Kegiatan Riset dan gerak motif
+
+1 Januari 2027
+
+- Menu Riset & Mitra berganti nama menjadi Kegiatan Riset (Research Activities). Tab Proyek Riset kini di depan dan terbuka lebih dulu, lalu Kerja Sama (Cooperation). Alamat halamannya tetap sama.
+- Judul di atas deretan logo menjadi Mitra (Partners).
+- Pada pilihan Semua halaman, motif bergerak sama seperti di Beranda.
+- Motif Klaster komputasi mendapat titik cahaya yang berjalan di garis antarkomputer.
+
 ## Pilihan urutan anggota
 
 1 Januari 2027

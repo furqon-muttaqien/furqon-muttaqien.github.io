@@ -165,8 +165,8 @@ Klik **Terbitkan** atau **Simpan dan terbitkan**. Setelah itu, menu **Kelola** b
 ![Gambar layar](../../gambar/3-ks-status.webp){ width="311" }
 *Kotak Status di halaman Ubah.*
 
-- Kerja sama yang terbit tampil di menu **Riset & Mitra**, terpisah antara Nasional dan Internasional.
-- Logo atau nama mitranya tampil di bagian **Mitra dan Kolaborator**.
+- Kerja sama yang terbit tampil di menu **Kegiatan Riset**, tab **Kerja Sama**, terpisah antara Nasional dan Internasional.
+- Logo atau nama mitranya tampil di bagian **Mitra**, di atas kedua tabnya.
 
 ![Gambar layar](../../gambar/3-situs-kerjasama-c.webp){ width="760" }
-*Halaman Riset & Mitra di situs.*
+*Tab Kerja Sama di halaman Kegiatan Riset.*
