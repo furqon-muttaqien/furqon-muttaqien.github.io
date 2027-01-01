@@ -99,7 +99,7 @@ Profil selain Periset memerlukan minimal satu pembimbing dari situs ini sebelum 
 
 - Kartu Periset dan postdoctoral memuat kepakaran serta jumlah publikasi, KI, dan proyek risetnya. Mahasiswa, asisten, dan alumni berkartu ringkas.
 - Pimpinan tampil paling depan dan berlabel. Ketua berbingkai emas, dan Kepala Pusat Riset berbingkai emas ganda dengan mahkota.
-- Periset lainnya berurut menurut jenjang jabatan dari yang tertinggi, lalu menurut nama. Yang belum memiliki jabatan tampil paling akhir.
+- Setelah pimpinan, anggota berurut menurut abjad, atau menurut jabatan jika Reader memilihnya di Pengaturan Situs.
 - Di mode Pusat Riset, setiap Kelompok Riset memiliki tabnya sendiri.
 - Pengunjung bisa mencari nama atau kepakaran, dan memilih kategori anggota.
 - Kartunya bisa berukuran lain, bergaya bulat, atau tanpa kartu, sesuai pilihan Reader di Pengaturan Situs.
